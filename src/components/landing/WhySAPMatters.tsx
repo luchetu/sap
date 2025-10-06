@@ -49,7 +49,7 @@ export default function WhySAPMatters() {
         {/* Section Header */}
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
-            Why SAP Matters
+            Why The Surveillance and Accountability Project Matters
           </h2>
         </div>
 
@@ -58,7 +58,7 @@ export default function WhySAPMatters() {
           {cards.map((card, index) => (
             <div key={index} className="bg-gray-50 rounded-2xl p-8 lg:p-10 hover:shadow-lg transition-shadow duration-300 text-center">
               {/* Icon */}
-              <div className="w-16 h-16 bg-[#FF3333] rounded-full flex items-center justify-center mx-auto mb-6">
+              <div className="w-16 h-16 bg-[#14256E] rounded-full flex items-center justify-center mx-auto mb-6">
                 <div className="text-white">
                   {card.icon}
                 </div>
@@ -73,7 +73,7 @@ export default function WhySAPMatters() {
               <div className="space-y-3">
                 {card.features.map((feature, featureIndex) => (
                   <div key={featureIndex} className="flex items-center justify-center">
-                    <div className="w-2 h-2 bg-[#FF3333] rounded-full mr-3"></div>
+                    <div className="w-2 h-2 bg-[#14256E] rounded-full mr-3"></div>
                     <span className="text-gray-700">{feature}</span>
                   </div>
                 ))}

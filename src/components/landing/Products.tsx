@@ -19,7 +19,7 @@ export default function Products() {
           {/* Product 1: Surveillance Research */}
           <div className="bg-gray-50 rounded-2xl p-8 lg:p-10 hover:shadow-lg transition-shadow duration-300">
             <div className="flex items-center mb-6">
-              <div className="w-12 h-12 bg-[#FF3333] rounded-lg flex items-center justify-center mr-4">
+              <div className="w-12 h-12 bg-[#14256E] rounded-lg flex items-center justify-center mr-4">
                 <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
                 </svg>
@@ -33,24 +33,24 @@ export default function Products() {
 
             <div className="space-y-3 mb-8">
               <div className="flex items-start">
-                <div className="w-2 h-2 bg-[#FF3333] rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                <div className="w-2 h-2 bg-[#14256E] rounded-full mt-2 mr-3 flex-shrink-0"></div>
                 <span className="text-gray-700">Forensic analysis of spyware and malware</span>
               </div>
               <div className="flex items-start">
-                <div className="w-2 h-2 bg-[#FF3333] rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                <div className="w-2 h-2 bg-[#14256E] rounded-full mt-2 mr-3 flex-shrink-0"></div>
                 <span className="text-gray-700">Investigations into government surveillance practices</span>
               </div>
               <div className="flex items-start">
-                <div className="w-2 h-2 bg-[#FF3333] rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                <div className="w-2 h-2 bg-[#14256E] rounded-full mt-2 mr-3 flex-shrink-0"></div>
                 <span className="text-gray-700">Digital security workshops for journalists and activists</span>
               </div>
               <div className="flex items-start">
-                <div className="w-2 h-2 bg-[#FF3333] rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                <div className="w-2 h-2 bg-[#14256E] rounded-full mt-2 mr-3 flex-shrink-0"></div>
                 <span className="text-gray-700">Annual <em>State of Surveillance in Kenya</em> reports</span>
               </div>
             </div>
 
-            <button className="w-full bg-black hover:bg-gray-800 text-white font-bold py-4 px-6 rounded-xl transition-colors duration-200">
+            <button className="w-full bg-[#14256E] hover:bg-[#14256E]/90 text-white font-bold py-4 px-6 rounded-xl transition-colors duration-200">
               Explore Our Research
             </button>
           </div>
@@ -58,7 +58,7 @@ export default function Products() {
           {/* Product 2: Digital Democracy */}
           <div className="bg-gray-50 rounded-2xl p-8 lg:p-10 hover:shadow-lg transition-shadow duration-300">
             <div className="flex items-center mb-6">
-              <div className="w-12 h-12 bg-[#FF3333] rounded-lg flex items-center justify-center mr-4">
+              <div className="w-12 h-12 bg-[#E89C31] rounded-lg flex items-center justify-center mr-4">
                 <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
                 </svg>
@@ -72,24 +72,24 @@ export default function Products() {
 
             <div className="space-y-3 mb-8">
               <div className="flex items-start">
-                <div className="w-2 h-2 bg-[#FF3333] rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                <div className="w-2 h-2 bg-[#14256E] rounded-full mt-2 mr-3 flex-shrink-0"></div>
                 <span className="text-gray-700">Multi-language support (Kiswahili, English, local languages)</span>
               </div>
               <div className="flex items-start">
-                <div className="w-2 h-2 bg-[#FF3333] rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                <div className="w-2 h-2 bg-[#14256E] rounded-full mt-2 mr-3 flex-shrink-0"></div>
                 <span className="text-gray-700">USSD & SMS integration for feature phone users</span>
               </div>
               <div className="flex items-start">
-                <div className="w-2 h-2 bg-[#FF3333] rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                <div className="w-2 h-2 bg-[#14256E] rounded-full mt-2 mr-3 flex-shrink-0"></div>
                 <span className="text-gray-700">Real-time analytics for government decision-making</span>
               </div>
               <div className="flex items-start">
-                <div className="w-2 h-2 bg-[#FF3333] rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                <div className="w-2 h-2 bg-[#14256E] rounded-full mt-2 mr-3 flex-shrink-0"></div>
                 <span className="text-gray-700">Civic education programs for marginalized communities</span>
               </div>
             </div>
 
-            <button className="w-full bg-[#FF3333] hover:bg-[#FF3333]/90 text-white font-bold py-4 px-6 rounded-xl transition-colors duration-200">
+            <button className="w-full bg-[#E89C31] hover:bg-[#E89C31]/90 text-white font-bold py-4 px-6 rounded-xl transition-colors duration-200">
               Platform Demo
             </button>
           </div>

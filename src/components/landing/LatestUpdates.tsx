@@ -38,7 +38,7 @@ export default function LatestUpdates() {
             <div key={index} className="bg-gray-50 rounded-2xl p-8 hover:shadow-lg transition-shadow duration-300">
               {/* Category Badge */}
               <div className="mb-4">
-                <span className="bg-[#FF3333] text-white px-3 py-1 rounded-full text-sm font-medium">
+                <span className="bg-[#14256E] text-white px-3 py-1 rounded-full text-sm font-medium">
                   {update.category}
                 </span>
               </div>
@@ -63,7 +63,7 @@ export default function LatestUpdates() {
 
         {/* CTA Button */}
         <div className="text-center">
-          <button className="bg-[#FF3333] hover:bg-[#FF3333]/90 text-white px-8 py-4 rounded-lg text-lg font-semibold transition-colors duration-200">
+          <button className="bg-[#14256E] hover:bg-[#14256E]/90 text-white px-8 py-4 rounded-lg text-lg font-semibold transition-colors duration-200">
             Follow Our Progress
           </button>
         </div>
