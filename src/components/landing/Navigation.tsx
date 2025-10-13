@@ -3,6 +3,10 @@ import Image from 'next/image';
 
 export default function Navigation() {
   const navItems = ['Home', 'Research', 'Democracy', 'SDGs', 'About', 'Contact'];
+  const subdomainItems = [
+    { name: 'Surveillance', url: 'https://surveillance.sapdigital.org' },
+    { name: 'Accountability', url: 'https://accountability.sapdigital.org' }
+  ];
 
   return (
     <nav className="fixed top-0 left-0 w-full z-50 bg-[#FFE8B8] backdrop-blur-md border-b border-[#FFE8B8]">
@@ -30,14 +34,21 @@ export default function Navigation() {
                 {item}
               </a>
             ))}
+            
+            {/* Subdomain Links */}
+            {subdomainItems.map((subdomain) => (
+              <a
+                key={subdomain.name}
+                href={subdomain.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#14256E] hover:text-[#FFE8B8] hover:bg-[#14256E] px-3 py-1 rounded-lg transition-all duration-200 font-medium border border-[#14256E]"
+              >
+                {subdomain.name}
+              </a>
+            ))}
           </div>
 
-          {/* CTA Button */}
-          <div className="flex-shrink-0">
-            <button className="bg-[#14256E] hover:bg-[#14256E]/90 text-white px-6 py-2 rounded-lg font-semibold transition-colors duration-200">
-              Get Involved
-            </button>
-          </div>
 
           {/* Mobile menu button */}
           <div className="md:hidden">
