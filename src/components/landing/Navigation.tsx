@@ -5,7 +5,7 @@ export default function Navigation() {
   const navItems = ['Home', 'Research', 'Democracy', 'SDGs', 'About', 'Contact'];
 
   return (
-    <nav className="fixed top-0 left-0 w-full z-50 bg-[#FFE8B8]/95 backdrop-blur-md border-b border-[#FFE8B8]">
+    <nav className="fixed top-0 left-0 w-full z-50 bg-[#FFE8B8] backdrop-blur-md border-b border-[#FFE8B8]">
       <div className="max-w-6xl mx-auto px-4">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
