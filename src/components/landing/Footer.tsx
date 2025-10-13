@@ -31,7 +31,7 @@ export default function Footer() {
                 <li key={link}>
                   <a 
                     href={`#${link.toLowerCase()}`}
-                    className="text-gray-300 hover:text-[#14256E] transition-colors duration-200"
+                    className="text-gray-300 hover:text-[#FFE8B8] transition-colors duration-200"
                   >
                     {link}
                   </a>
@@ -61,7 +61,7 @@ export default function Footer() {
                   <a
                     key={social.name}
                     href="#"
-                    className="flex items-center space-x-2 text-gray-300 hover:text-[#14256E] transition-colors duration-200"
+                    className="flex items-center space-x-2 text-gray-300 hover:text-[#FFE8B8] transition-colors duration-200"
                   >
                     <span className="text-xl">{social.icon}</span>
                     <span className="text-sm">{social.handle}</span>
