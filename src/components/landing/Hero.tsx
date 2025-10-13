@@ -26,7 +26,7 @@ export default function Hero() {
             Get Involved
           </button>
           
-          <button className="bg-[#E89C31] hover:bg-[#E89C31]/90 text-white px-8 py-4 rounded-lg text-lg font-semibold transition-colors duration-200 w-full sm:w-auto">
+          <button className="bg-[#FFE8B8] hover:bg-[#FFE8B8]/90 text-[#14256E] px-8 py-4 rounded-lg text-lg font-semibold transition-colors duration-200 w-full sm:w-auto">
             Our Research
           </button>
           

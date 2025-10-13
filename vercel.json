@@ -1,0 +1,26 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/under-construction",
+      "permanent": false,
+      "has": [
+        {
+          "type": "host",
+          "value": "surveillance.sapdigital.org"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/under-construction", 
+      "permanent": false,
+      "has": [
+        {
+          "type": "host",
+          "value": "accountability.sapdigital.org"
+        }
+      ]
+    }
+  ]
+}

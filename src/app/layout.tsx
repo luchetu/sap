@@ -16,9 +16,9 @@ export const metadata: Metadata = {
   title: "The Surveillance and Accountability Project",
   description: "Protecting rights and empowering voices in Kenya's digital landscape through surveillance research and digital democracy platforms.",
   icons: {
-    icon: '/SAPLogo.png',
-    shortcut: '/SAPLogo.png',
-    apple: '/SAPLogo.png',
+    icon: '/SAPnew.png',
+    shortcut: '/SAPnew.png',
+    apple: '/SAPnew.png',
   },
 };
 
